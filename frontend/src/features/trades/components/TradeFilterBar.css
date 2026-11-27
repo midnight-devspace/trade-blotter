@@ -1,0 +1,66 @@
+.trade-filter-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.trade-filter-bar input {
+  flex: 1;
+  min-width: 200px;
+  max-width: 400px;
+}
+
+.trade-filter-bar select {
+  min-width: 130px;
+}
+
+.trade-filter-bar button {
+  background-color: transparent;
+  border: 1px solid #475569;
+  color: #e2e8f0;
+}
+
+.trade-filter-bar button:hover {
+  background-color: #334155;
+}
+
+.trade-filter-bar input,
+.trade-filter-bar select {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 14px;
+  height: 40px;
+  box-sizing: border-box;
+}
+
+.trade-filter-bar input::placeholder {
+  color: #94a3b8;
+}
+
+.trade-filter-bar input:focus,
+.trade-filter-bar select:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 1px;
+}
+
+.trade-filter-bar button {
+  height: 40px;
+}
+
+@media (max-width: 768px) {
+  .trade-filter-bar input {
+    flex: 1 1 100%;
+    max-width: none;
+    min-width: 0;
+  }
+
+  .trade-filter-bar select,
+  .trade-filter-bar button {
+    flex: 1;
+  }
+}

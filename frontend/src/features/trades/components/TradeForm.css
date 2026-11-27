@@ -1,0 +1,60 @@
+.trade-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.trade-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.trade-form-field label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #cbd5e1;
+}
+
+.trade-form-field input,
+.trade-form-field select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font: inherit;
+  color-scheme: dark;
+}
+
+.trade-form-field input:focus,
+.trade-form-field select:focus {
+  outline: 2px solid #2563eb;
+}
+
+.trade-form-field--full {
+  grid-column: 1 / -1;
+}
+
+.trade-form-error {
+  grid-column: 1 / -1;
+  color: #f87171;
+  font-size: 13px;
+  margin: 0;
+}
+
+.trade-form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #334155;
+}
+
+@media (max-width: 600px) {
+  .trade-form {
+    grid-template-columns: 1fr;
+  }
+}

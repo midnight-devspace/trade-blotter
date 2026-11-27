@@ -1,0 +1,188 @@
+.toast-notification {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  padding: 16px 20px;
+  border: 1px solid #166534;
+  border-radius: 8px;
+
+  background-color: #132e25;
+  color: #4ade80;
+
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  max-width: calc(100% - 48px);
+}
+
+.app .toast-notification button {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  font-size: 20px;
+}
+
+.trade-cancel-details {
+  padding: 16px;
+  background-color: #0f172a;
+  border-radius: 8px;
+}
+
+.trade-cancel-details p {
+  margin: 8px 0;
+}
+
+.trade-cancel-warning {
+  color: #f87171;
+  font-size: 13px;
+}
+
+.app .trade-cancel-confirm-button {
+  background-color: #b91c1c;
+}
+
+.app .trade-cancel-confirm-button:hover:not(:disabled) {
+  background-color: #991b1b;
+}
+
+.connection-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.connection-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.connection-status--connected {
+  color: #4ade80;
+}
+
+.connection-status--connecting {
+  color: #fbbf24;
+}
+
+.connection-status--disconnected {
+  color: #f87171;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #334155;
+}
+
+.app-header__title h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.app-header__title p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.app-header .connection-status {
+  margin: 0;
+}
+
+.app-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.button-primary,
+.button-secondary {
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.button-primary {
+  background-color: #2563eb;
+  color: white;
+  border: 1px solid #2563eb;
+}
+
+.button-secondary {
+  background-color: transparent;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+}
+
+.button-primary:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+.button-secondary:hover:not(:disabled) {
+  background-color: #334155;
+}
+
+.app-toolbar button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.app {
+  width: 100%;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.app-toolbar .button-secondary {
+  background-color: transparent;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+}
+
+.app-toolbar .button-secondary:hover:not(:disabled) {
+  background-color: #334155;
+}
+
+.trade-state {
+  padding: 32px 20px;
+  text-align: center;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background-color: #1e293b;
+  color: #cbd5e1;
+}
+
+.trade-state p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.trade-state--error {
+  background-color: #2d151b;
+  border-color: #7f1d1d;
+  color: #f87171;
+}
+
+.trade-refreshing {
+  color: #94a3b8;
+  font-size: 13px;
+  padding: 8px 0;
+}

@@ -1,0 +1,5 @@
+export enum TradeEventType {
+  CREATED = 'TRADE_CREATED',
+  AMENDED = 'TRADE_AMENDED',
+  CANCELLED = 'TRADE_CANCELLED',
+}

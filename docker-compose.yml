@@ -1,0 +1,50 @@
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: trade_blotter
+      POSTGRES_USER: trade_user
+      POSTGRES_PASSWORD: trade_password
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U trade_user -d trade_blotter"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+
+    ports:
+      - "127.0.0.1:3000:3000"
+
+    environment:
+      PORT: 3000
+      FRONTEND_URL: http://localhost:5173
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USERNAME: trade_user
+      DB_PASSWORD: trade_password
+      DB_DATABASE: trade_blotter
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        VITE_API_BASE_URL: http://localhost:3000/api/v1
+
+    ports:
+      - "127.0.0.1:5173:80"
+
+    depends_on:
+      - backend
+volumes:
+  postgres_data:

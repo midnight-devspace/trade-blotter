@@ -1,0 +1,17 @@
+# Dependencies
+**/node_modules
+
+# Build artifacts
+**/dist
+**/*.tsbuildinfo
+
+# Test coverage
+**/coverage
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Version control
+.git
